@@ -4,3 +4,18 @@
 
 # Escribe tu solución debajo:
 
+base = float(input("Base: "))
+exponente = int(input("Exponente: "))
+
+while exponente < 1:
+    print("El exponente tiene que ser un número positivo:")
+    exponente = int(input("Exponente: "))
+
+resultado = 1
+contador = 0
+
+while contador < exponente:
+    resultado = resultado * base
+    contador += 1
+
+print(f"{base} elevado a {exponente} = {resultado:.2f}")

@@ -4,3 +4,17 @@
 
 # Escribe tu solución debajo:
 
+letra = ""
+
+while letra != " ":
+    letra = input("Esribe una letra (introduce esacio para salir): ")
+    while len(letra) != 1:
+        print("Has escrito mas de un carácter")
+        letra = input("Exribe una letra (introduce esacio para salir): ")
+    if letra != " ":
+        if letra in "aeiouAEIOU":
+            print("VOCAL")
+        elif letra in "qwrtypsdfghjklñzxcvbnmQWRTYPSDFGHJKLÑZXCVBNM":
+            print("NO VOCAL")
+        else:
+            print("NO CONTEMPLADO")

@@ -4,3 +4,11 @@
 
 # Escribe tu solución debajo:
 
+numero = int(input("Inroduce un numero: "))
+
+contador = 1
+
+while contador <= 10:
+    multiplica = numero * contador
+    print(f"{numero} x {contador} = {multiplica}")
+    contador += 1

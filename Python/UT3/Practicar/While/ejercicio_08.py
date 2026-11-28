@@ -4,3 +4,10 @@
 
 # Escribe tu solución debajo:
 
+coche_1 = 70
+coche_2 = 150
+
+while coche_1 != coche_2:
+    coche_1 += 1
+    coche_2 -= 1
+print(coche_1)
