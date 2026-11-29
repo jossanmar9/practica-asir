@@ -4,3 +4,10 @@
 
 # Escribe tu solución debajo:
 
+
+
+for numero in range(1,6):
+    print(f"La table de multiplicar del {numero} es :")
+    for multiplica in range(1,11):
+        resultado = numero * multiplica
+        print(f"{numero} X {multiplica} = {resultado}")

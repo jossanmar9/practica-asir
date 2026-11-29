@@ -4,3 +4,13 @@
 
 # Escribe tu solución debajo:
 
+sueldo_h = float(input("Introduce el sueldo por hora: "))
+horas_totales = 0
+
+
+for dia in range(1, 7):
+    horas = float(input(f"Introduce las horas trabajadas el dia {dia}: "))
+    horas_totales += horas
+sueldo_total = sueldo_h * horas_totales
+print(f"El sueldo total semanal son {sueldo_total:.2f}€ y el total de horas trabajadas es {horas_totales}")
+

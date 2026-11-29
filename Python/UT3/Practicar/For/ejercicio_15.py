@@ -6,3 +6,16 @@
 
 # Escribe tu solución debajo:
 
+empleados = int(input("Intorduce el numeor de empleados:"))
+sueldo_h = float(input("Introduce el sueldo por hora: "))
+sueldo_total = 0
+
+for empleado in range(1, empleados + 1):
+    horas_t = 0
+    for dias in range(1, 8):
+        horas = int(input(f"Quantas horas has trabadjo el dia {dias}: "))
+        horas_t += horas
+    sueldo = sueldo_h * horas_t
+    print(f"El sueldo del empleado {empleado} es {sueldo}€")
+    sueldo_total += sueldo
+print(f"El sueldo que ha pagaodo la empresa por los {empleados} trabajadores es {sueldo_total}€")

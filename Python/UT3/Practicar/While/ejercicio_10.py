@@ -4,3 +4,30 @@
 
 # Escribe tu solución debajo:
 
+import random
+
+numero = random.randint(1, 100)
+
+intentos = 0
+intentos_totales = 10
+
+while intentos < intentos_totales:
+    pedido = int(input("Escribe un número del 1 al 100, solo tienes 10 intentos: "))
+    if pedido < numero:
+        print("El número que buscas es mayor")
+        intentos += 1
+        totales = intentos_totales - intentos
+        print(f"Te quedan {totales} intentos ")
+    elif pedido > numero:
+        print("El númeor que buscas es menor")
+        intentos += 1
+        totales = intentos_totales - intentos
+        print(f"Te quedan {totales} intentos ")
+    elif pedido == numero:
+        print("El número es correcto")
+        intentos += 1
+        print(f"Enhorabuena, has acertado el número en {intentos} intentos")
+        break
+else:
+    print(f"Has agotado el número de intentos, el número era {numero}")
+    

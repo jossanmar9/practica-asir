@@ -4,3 +4,12 @@
 
 # Escribe tu solución debajo:
 
+
+pagado = 0
+pago = 10
+
+for mes in range(1, 11):
+    print(f"El mes {mes} has pagado {pago}")
+    pagado += pago
+    pago = pago * 2
+print(f"El total pagado es {pagado}")

@@ -6,3 +6,12 @@
 
 # Escribe tu solución debajo:
 
+numero = int(input("Introduce un numero: "))
+
+for d in range(2, numero):
+        if numero % d == 0:
+            print("No es primo)")
+            break
+else:
+    print("Es primo")
+
