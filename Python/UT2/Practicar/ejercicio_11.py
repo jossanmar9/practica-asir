@@ -9,3 +9,14 @@
 
 # Escribe tu solución debajo:
 
+nom = input("Escriu el teu noum complet: ")
+
+majuscula = nom.upper()
+minuscula = nom.lower()
+titol = nom.title()
+carcters = len(nom.replace(" ", ""))
+
+print(majuscula)
+print(minuscula)
+print(titol)
+print(carcters)

@@ -2,3 +2,8 @@
 
 # Escribe tu solución debajo:
 
+edad = int(input("Introduce tu edad: "))
+
+edad_futuro = (2030-2026) + edad
+
+print(f"En 2030 tendrás {edad_futuro} años")

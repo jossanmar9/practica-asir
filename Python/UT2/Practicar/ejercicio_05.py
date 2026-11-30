@@ -4,3 +4,10 @@
 
 # Escribe tu solución debajo:
 
+numero = str(input("Escriu un número: "))
+
+conversio = int(numero)
+
+multiplica = conversio * 10
+
+print(multiplica)

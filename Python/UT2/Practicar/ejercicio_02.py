@@ -8,3 +8,8 @@
 
 # Escribe tu solución debajo:
 
+nom = input("Escriu el teu nom: ")
+cognom = input("Escriu el teu cognom: ")
+ciutat = input("Escriu la teua ciutat de naixement: ")
+
+print(f"Hola, el emu nom es {nom} {cognom} i vaig naixer a {ciutat}")

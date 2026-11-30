@@ -2,3 +2,6 @@
 
 # Escribe tu solución debajo:
 
+nombre = input("Escribe tu nombre: ")
+
+print(f"Hola, {nombre}, bienvenido a Python!")

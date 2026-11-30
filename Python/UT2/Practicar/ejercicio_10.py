@@ -8,3 +8,12 @@
 
 # Escribe tu solución debajo:
 
+frase = input("Escriu una frase: ")
+
+majuscula = frase.upper()
+minuscula = frase.lower()
+titol = frase.title()
+
+print(majuscula)
+print(minuscula)
+print(titol)

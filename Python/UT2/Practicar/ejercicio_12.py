@@ -6,3 +6,9 @@
 
 # Escribe tu solución debajo:
 
+asignatura = input("Escriu la teua asignatura favorita: ")
+credits = int(input("Escriu el numero de crèdits: "))
+nota = float(input("Escriu la nota: "))
+
+print(f"La meua assignatura favorita es {asignatura}, te {credits} crèdits i tinguí una nota de {nota} punts.")
+

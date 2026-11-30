@@ -8,3 +8,12 @@
 
 # Escribe tu solución debajo:
 
+frase = input("Escriu una frase: ")
+
+primers = frase[0:6]
+ultims = frase[-5:]
+parells = frase[1::2]
+
+print(primers)
+print(ultims)
+print(parells)

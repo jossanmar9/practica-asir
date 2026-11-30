@@ -2,3 +2,8 @@
 
 # Escribe tu solución debajo:
 
+cena = 123.65
+
+propina = 123.65 * 0.10
+
+print(f"La propina es {propina:.2f}€")

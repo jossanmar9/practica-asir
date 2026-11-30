@@ -4,3 +4,12 @@
 
 # Escribe tu solución debajo:
 
+frase = "Python es genial"
+
+primer = frase[0]
+ultim = frase[-1]
+mig = frase[7:9]
+
+print(primer)
+print(ultim)
+print(mig)

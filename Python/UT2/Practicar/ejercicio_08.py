@@ -4,3 +4,8 @@
 
 # Escribe tu solución debajo:
 
+frase = input("Escriu una frase: ")
+
+contar = len(frase)
+
+print(f"La frase <<{frase}>> té {contar} caracters")

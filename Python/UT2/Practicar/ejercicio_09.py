@@ -4,3 +4,8 @@
 
 # Escribe tu solución debajo:
 
+paraula = input("Esciru una paraula: ")
+
+resultat = "a" in paraula
+
+print(resultat)

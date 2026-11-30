@@ -2,3 +2,8 @@
 
 # Escribe tu solución debajo:
 
+metros = 1.75
+
+centimetros = metros * 100
+
+print(f"Mi altura son {metros} metros, o {centimetros:.0f} centimetros")

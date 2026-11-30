@@ -2,3 +2,7 @@
 
 # Escribe tu solución debajo:
 
+frase = "Abascal, vago y subnormal"
+caracteres = len(frase)
+
+print(f"La frase <<{frase}>> tiene {caracteres} caracteres")

@@ -4,3 +4,9 @@
 
 # Escribe tu solución debajo:
 
+paraula = input("Escriu una paraula: ")
+numero = int(input("Escriu el número de voltes que vols que es repetisca: "))
+
+repeticio = paraula * numero
+
+print(repeticio)
