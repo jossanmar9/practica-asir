@@ -1,0 +1,8 @@
+2026-11-30 08:00:01 INFO Servidor iniciado
+2026-11-30 08:05:12 WARNING Disco al 80%
+2026-11-30 08:10:45 ERROR No se puede conectar a la base de datos
+2026-11-30 08:11:02 INFO Reintentando conexión
+2026-11-30 08:11:30 ERROR Tiempo de espera agotado
+2026-11-30 09:00:00 INFO Copia de seguridad completada
+2026-11-30 09:30:15 WARNING Memoria al 90%
+2026-11-30 10:00:00 INFO Usuario jose conectado

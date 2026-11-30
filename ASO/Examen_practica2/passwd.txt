@@ -1,0 +1,7 @@
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+jose:x:1000:1000:Jose:/home/jose:/bin/bash
+ana:x:1001:1001:Ana:/home/ana:/bin/bash
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+soporte:x:1002:1002:Soporte:/home/soporte:/bin/sh
